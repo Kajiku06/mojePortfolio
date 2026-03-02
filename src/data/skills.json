@@ -1,0 +1,25 @@
+[
+  {
+    "category": "Języki programowania",
+    "skills": ["C++", "Python", "C#", "JavaScript", "TypeScript", "PHP"]
+  },
+  {
+    "category": "Frameworki i CMS",
+    "skills": ["WordPress", "React", "Next.js", "Headless CMS (Strapi/Contentful)", "Express"]
+  },
+  {
+    "category": "Bazy danych",
+    "skills": ["MariaDB", "phpMyAdmin", "MongoDB (NoSQL)", "MySQL"]
+  },
+  {
+    "category": "Inne umiejętności",
+    "skills": [
+      "SEO i optymalizacja treści",
+      "Pisanie wartościowych treści/blogów",
+      "Zasady tworzenia stron (typografia, kolory, dostępność)",
+      "Odczyt i wdrażanie projektów z Figma",
+      "Szybkie uczenie się i elastyczność",
+      "Korzystanie z wielu narzędzi i źródeł"
+    ]
+  }
+]

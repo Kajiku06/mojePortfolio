@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": "[NAZWA PROJEKTU 1]",
+    "description": "[OPIS PROJEKTU - co robisz, zastosowane technologie i rezultaty]",
+    "tags": ["[TECH 1]", "[TECH 2]", "[TECH 3]"],
+    "link": "[URL DO REPOZYTORIUM LUB DEMO]",
+    "image": "/images/project1.jpg"
+  },
+  {
+    "id": 2,
+    "title": "[NAZWA PROJEKTU 2]",
+    "description": "[OPIS PROJEKTU - co robisz, zastosowane technologie i rezultaty]",
+    "tags": ["[TECH 1]", "[TECH 2]"],
+    "link": "[URL DO REPOZYTORIUM LUB DEMO]",
+    "image": "/images/project2.jpg"
+  },
+  {
+    "id": 3,
+    "title": "[NAZWA PROJEKTU 3]",
+    "description": "[OPIS PROJEKTU - co robisz, zastosowane technologie i rezultaty]",
+    "tags": ["[TECH 1]", "[TECH 2]", "[TECH 3]"],
+    "link": "[URL DO REPOZYTORIUM LUB DEMO]",
+    "image": "/images/project3.jpg"
+  }
+  ,
+  {
+    "id": 4,
+    "title": "Wsparcie, rozwój i pozycjonowanie — Polish Yacht Registration",
+    "description": "Wsparcie techniczne, rozwój funkcjonalności oraz działania SEO dla serwisu rejestracji jachtów. Prace obejmowały optymalizację wydajności, poprawki responsywności oraz optymalizację treści pod frazy kluczowe.",
+    "tags": ["WordPress", "PHP", "SEO", "Optymalizacja wydajności"],
+    "link": "https://polish-yacht-registration.pl/",
+    "image": "/images/project4.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Wsparcie, rozwój i pozycjonowanie — Fotomati",
+    "description": "Kompleksowe wsparcie i rozwój strony fotograficznej: wdrożenia, aktualizacje, optymalizacja SEO oraz poprawa UX i ładowania stron.",
+    "tags": ["WordPress", "SEO", "Optymalizacja obrazów", "Performance"],
+    "link": "https://fotomati.pl/",
+    "image": "/images/project5.jpg"
+  }
+  ,
+  {
+    "id": 6,
+    "title": "Wsparcie, rozwój i pozycjonowanie — AN-MED",
+    "description": "Wsparcie techniczne i rozwój serwisu kliniki stomatologicznej. Strona oparta na WordPress (motyw/wp-content), prace obejmowały optymalizację wydajności, SEO oraz poprawki responsywności.",
+    "tags": ["WordPress", "PHP", "SEO", "Optymalizacja wydajności"],
+    "link": "https://www.an-med.com/",
+    "image": "/images/project6.jpg"
+  }
+]

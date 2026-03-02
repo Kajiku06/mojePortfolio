@@ -1,0 +1,14 @@
+﻿[
+  {
+    "category": "Frontend",
+    "skills": ["[UMIEJĘTNOŚĆ 1]", "[UMIEJĘTNOŚĆ 2]", "[UMIEJĘTNOŚĆ 3]"]
+  },
+  {
+    "category": "Backend",
+    "skills": ["[UMIEJĘTNOŚĆ 1]", "[UMIEJĘTNOŚĆ 2]", "[UMIEJĘTNOŚĆ 3]"]
+  },
+  {
+    "category": "Tools & Other",
+    "skills": ["[UMIEJĘTNOŚĆ 1]", "[UMIEJĘTNOŚĆ 2]", "[UMIEJĘTNOŚĆ 3]"]
+  }
+]
